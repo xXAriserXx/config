@@ -1,0 +1,60 @@
+{
+    "common": {
+        "bookBtn": "Book on Airbnb",
+        "contactBtn": "Contact us",
+        "menu": {
+            "about": "The Apartment",
+            "rooms": "Rooms",
+            "amenities": "Amenities",
+            "location": "Location",
+            "gallery": "Gallery"
+        }
+    },
+    "hero": {
+        "title": "Slow Living in the Heart of Sicily",
+        "subtitle": "Your quiet home in Grotte, near Agrigento. Relax, breathe, and enjoy the authentic Mediterranean life."
+    },
+    "about": {
+        "title": "A Space to Breathe",
+        "description": "Casamì is more than just an apartment; it's a retreat. Located in the quiet village of Grotte, we offer a 100m² sanctuary designed for peace and comfort. Whether you're a couple seeking romance, a family on holiday, or a traveler wanting to slow down, you'll find your home here."
+    },
+    "rooms": {
+        "title": "Rooms & Spaces",
+        "description": "Three bedrooms, a fully equipped kitchen, and a sun-filled living area. Simple, comfortable, and yours.",
+        "items": [
+            {
+                "name": "Master Bedroom",
+                "desc": "King size bed, balcony view"
+            },
+            {
+                "name": "Twin Room",
+                "desc": "Two single beds, quiet courtyard side"
+            },
+            {
+                "name": "Single/Study",
+                "desc": "Perfect for reading or a child"
+            }
+        ]
+    },
+    "amenities": {
+        "title": "Amenities",
+        "description": "Everything you need to feel at home.",
+        "list": [
+            "Free WiFi",
+            "Air Conditioning",
+            "Fully Equipped Kitchen",
+            "Washing Machine",
+            "Coffee Machine",
+            "Fresh Linens",
+            "Balcony",
+            "Free Parking Nearby"
+        ]
+    },
+    "location": {
+        "title": "Grotte & Agrigento",
+        "description": "Authentic Sicily, away from the crowds but close to everything. The Valley of the Temples and the sea are just a short drive away."
+    },
+    "gallery": {
+        "title": "Atmosphere"
+    }
+}

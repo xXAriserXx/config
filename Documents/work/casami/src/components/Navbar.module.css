@@ -1,0 +1,91 @@
+.nav {
+    padding: 1.5rem 0;
+    background-color: transparent;
+    position: fixed;
+    /* Changed from absolute to fixed for sticky behavior */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    /* Ensure it stays above everything */
+    transition: transform 0.3s ease, background-color 0.3s ease, padding 0.3s ease;
+}
+
+.scrolled {
+    background-color: var(--primary);
+    /* Olive background when scrolled */
+    padding: 1rem 0;
+    /* Slightly smaller padding */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+    transform: translateY(-100%);
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--background);
+    /* Ensure logo matches white links initially */
+}
+
+.links {
+    display: flex;
+    gap: 2rem;
+}
+
+.links a {
+    font-size: 0.95rem;
+    color: var(--background);
+    /* User requested white (background color var) */
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+.links a:hover {
+    opacity: 1;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    color: var(--background);
+}
+
+.bookBtn {
+    background-color: var(--background);
+    /* Invert for contrast against primary/hero */
+    color: var(--primary);
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius);
+    font-size: 0.9rem;
+    transition: background-color 0.2s, transform 0.2s;
+    font-weight: 500;
+}
+
+.bookBtn:hover {
+    background-color: #f0f0f0;
+}
+
+.langSwitch {
+    font-size: 0.85rem;
+    font-weight: 500;
+    opacity: 0.7;
+    color: var(--background);
+}
+
+@media (max-width: 768px) {
+    .links {
+        display: none;
+        /* simple mobile hide for now */
+    }
+}

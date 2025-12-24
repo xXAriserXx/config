@@ -1,0 +1,56 @@
+.about {
+    padding: var(--section-spacing) 0;
+    background-color: var(--background);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.textColumn {
+    flex: 1;
+}
+
+.imageColumn {
+    flex: 1;
+}
+
+.imageWrapper {
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary);
+}
+
+.description {
+    font-size: 1.1rem;
+    color: var(--foreground);
+    opacity: 0.9;
+    white-space: pre-wrap;
+    /* simple way to handle potential multilines */
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .title {
+        font-size: 2rem;
+    }
+}

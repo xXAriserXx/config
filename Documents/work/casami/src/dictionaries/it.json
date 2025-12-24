@@ -1,0 +1,60 @@
+{
+    "common": {
+        "bookBtn": "Prenota su Airbnb",
+        "contactBtn": "Contattaci",
+        "menu": {
+            "about": "L'Appartamento",
+            "rooms": "Stanze",
+            "amenities": "Servizi",
+            "location": "Posizione",
+            "gallery": "Galleria"
+        }
+    },
+    "hero": {
+        "title": "Vivere Lento nel Cuore della Sicilia",
+        "subtitle": "La tua casa tranquilla a Grotte, vicino Agrigento. Rilassati, respira e goditi l'autentica vita mediterranea."
+    },
+    "about": {
+        "title": "Uno Spazio per Respirare",
+        "description": "Casamì è più di un semplice appartamento; è un rifugio. Situato nel tranquillo paese di Grotte, offriamo un santuario di 100m² progettato per la pace e il comfort. Che tu sia in coppia, in famiglia o un viaggiatore in cerca di ritmi lenti, qui troverai la tua casa."
+    },
+    "rooms": {
+        "title": "Stanze e Spazi",
+        "description": "Tre camere da letto, una cucina completamente attrezzata e una zona giorno luminosa. Semplice, confortevole e tua.",
+        "items": [
+            {
+                "name": "Camera Matrimoniale",
+                "desc": "Letto king size, vista balcone"
+            },
+            {
+                "name": "Camera Doppia",
+                "desc": "Due letti singoli, lato cortile"
+            },
+            {
+                "name": "Camera Singola",
+                "desc": "Perfetta per leggere o per un bambino"
+            }
+        ]
+    },
+    "amenities": {
+        "title": "Servizi",
+        "description": "Tutto ciò di cui hai bisogno per sentirti a casa.",
+        "list": [
+            "WiFi Gratuito",
+            "Aria Condizionata",
+            "Cucina Attrezzata",
+            "Lavatrice",
+            "Macchina del Caffè",
+            "Biancheria Fresca",
+            "Balcone",
+            "Parcheggio Gratuito Vicino"
+        ]
+    },
+    "location": {
+        "title": "Grotte e Agrigento",
+        "description": "Sicilia autentica, lontano dalla folla ma vicino a tutto. La Valle dei Templi e il mare sono a breve distanza in auto."
+    },
+    "gallery": {
+        "title": "Atmosfera"
+    }
+}
